@@ -9,6 +9,7 @@ Channel: `security@turso.tech` per `https://turso.tech/.well-known/security.txt`
 | 2 | Turso support auto-ack | ticket `TUR-277` | Automated acknowledgement from generic support queue | received; recorded | 2026-11-23T20:41Z | Recorded in [`../cve-submission/report_20261123_181454.md`](../cve-submission/report_20261123_181454.md#disclosure-timeline-utc) |
 | 3 | Turso security routing | ticket `TUR-277` | Clarification reply requesting security-team routing | sent; recorded | 2026-11-23T20:44Z | Recorded in [`../cve-submission/report_20261123_181454.md`](../cve-submission/report_20261123_181454.md#disclosure-timeline-utc) |
 | 4 | VulnCheck | web form / `disclosure@vulncheck.com` | CVE assignment request for AFS-NFS-01 | submitted | 2026-11-27T18:31:14Z | VulnCheck case `09cfc547-ec96-4c0f-a469-48823a8137b1`; package draft: [`../submission/vulncheck/timeline.md`](../submission/vulncheck/timeline.md) |
+| 5 | VulnCheck | `disclosure@vulncheck.com` | Status + deadline check on the CVE request | sent | 2026-12-02 | Consolidated email covering five VulnCheck cases (`09cfc547…`, `8f436f9b…`, `9b27e637…`, `acd9d6e3…`, `4782edc1…`) sent to `disclosure@vulncheck.com`: the case has no CVE reservation and no written status; reply requested by **2026-12-04T12:00:00Z** to confirm/decline/redirect. Assignment only — vendor notification and coordination were handled by the reporter. |
 
 ## Sent package
 
@@ -27,6 +28,7 @@ Channel: `security@turso.tech` per `https://turso.tech/.well-known/security.txt`
 
 - [ ] Vendor security-team acknowledgement / routing confirmation
 - [x] VulnCheck submission for AFS-NFS-01 — case `09cfc547-ec96-4c0f-a469-48823a8137b1` recorded
+- [x] VulnCheck status/deadline email sent 2026-12-02 — no CVE reservation, no written status; reply due 2026-12-04T12:00:00Z
 - [ ] CVE/GHSA assignment — update `README.md`, `report.md`, and this log if assigned
 - [ ] Fix release — re-verify against PoCs before any further public disclosure
 - [ ] Disclosure timing — flexible, deferred to vendor/CNA; no fixed-day embargo
