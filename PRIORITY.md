@@ -30,7 +30,7 @@ the research even if the same issue is reported again.
 ## Independent timestamps
 
 - Wayback Machine snapshot 2026-12-02T20:25:00Z: <https://web.archive.org/web/20261202202500/https://github.com/Teycir/agentfs-cve>
-- Software Heritage save requested 2026-12-02T20:24:53Z; task pending at time of writing: <https://archive.softwareheritage.org/api/1/origin/save/2718648/\>
+- Software Heritage save requested 2026-12-02T20:24:53Z; task pending at time of writing: <https://archive.softwareheritage.org/api/1/origin/save/2718648/>
 
 ## Not claimed
 
