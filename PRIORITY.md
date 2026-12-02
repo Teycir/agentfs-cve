@@ -30,7 +30,8 @@ the research even if the same issue is reported again.
 ## Independent timestamps
 
 - Wayback Machine snapshot 2026-12-02T20:25:00Z: <https://web.archive.org/web/20261202202500/https://github.com/Teycir/agentfs-cve>
-- Software Heritage save requested 2026-12-02T20:24:53Z; task pending at time of writing: <https://archive.softwareheritage.org/api/1/origin/save/2718648/>
+- Software Heritage full visit 2026-12-02T21:00:10Z: `swh:1:snp:7f0f5816285e95455d22b92b54298a3a4be084fd` — <https://archive.softwareheritage.org/swh:1:snp:7f0f5816285e95455d22b92b54298a3a4be084fd>
+- Archived Wayback capture committed under `priority-anchors/` (sha256 pinned in `priority-anchors/VERIFY.md`); its SHA-1 Base32 equals the CDX digest `GFJQSV7TE3MI5O5PJB5FRI4NL3NGE4GQ`.
 
 ## Not claimed
 
