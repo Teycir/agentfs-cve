@@ -40,6 +40,7 @@ vulnerable files.
 | 2026-11-23T20:44Z | Clarification reply sent on `TUR-277` requesting security-team routing | [contact log](disclosure/contact-log.md) · [report disclosure timeline](cve-submission/report_20261123_181454.md#disclosure-timeline-utc) |
 | 2026-11-27T18:31:14Z | VulnCheck disclosure for AFS-NFS-01 — case `09cfc547-ec96-4c0f-a469-48823a8137b1` | [submission/vulncheck/timeline.md](submission/vulncheck/timeline.md) |
 | 2026-11-27T18:31:14Z | Report repository `Teycir/agentfs-cve` made public manually after VulnCheck submission | <https://github.com/Teycir/agentfs-cve> |
+| 2026-12-03 | AFS-NFS-01 submitted to VulDB (`vuldb.com/?submit`) as additional CNA route | [contact log](disclosure/contact-log.md) |
 
 ## Vulnerabilities found
 
@@ -190,7 +191,7 @@ python3 pocs/nfs_crash.py --outdir out/crash --port 11111 --name ../huge_sparse.
 | Tested binaries | build from source checked out at the `v0.6.4` tag: `agentfs v0.6.4-dirty`, sha256 `8abbf5f926f358739f0b600e185f6efd425eaaa89c07b0b2b573b44d2b16c0c4` (stable rustc 1.95.0, `--release --no-default-features`, build-only `branches-0.4.4` patch — see `range-verification.txt`); earlier `0a014eb-dirty` sha256 `048742a1…` |
 | Scope | Local source audit + live loopback NFSv3/MCP PoCs; non-destructive reads; lab-only writes |
 | Status | FINAL — AFS-NFS-01 confirmed on v0.6.4 tag source; AFS-MCP-01 confirmed |
-| Disclosure | AFS-NFS-01 submitted privately via email to `security@turso.tech` on 2026-11-23T20:40Z (package: `agentfs-cve-submission-20261123.zip`). Auto-ack received as support ticket **TUR-277**; clarification reply sent 2026-11-23T20:44Z requesting security-team routing. VulnCheck case `09cfc547-ec96-4c0f-a469-48823a8137b1` recorded 2026-11-27T18:31:14Z; repo made public manually after VulnCheck submission. No fixed deadline committed; publication coordinated with the vendor/CNA. AFS-MCP-01 not included in this submission. |
+| Disclosure | AFS-NFS-01 submitted privately via email to `security@turso.tech` on 2026-11-23T20:40Z (package: `agentfs-cve-submission-20261123.zip`). Auto-ack received as support ticket **TUR-277**; clarification reply sent 2026-11-23T20:44Z requesting security-team routing. VulnCheck case `09cfc547-ec96-4c0f-a469-48823a8137b1` recorded 2026-11-27T18:31:14Z; repo made public manually after VulnCheck submission. VulDB submission (`vuldb.com/?submit`) sent 2026-12-03. No fixed deadline committed; publication coordinated with the vendor/CNA. AFS-MCP-01 not included in this submission. |
 
 ## Disclosure status
 
@@ -198,7 +199,7 @@ AFS-NFS-01 was submitted privately via email to `security@turso.tech` on
 2026-11-23T20:40Z (attachment: `agentfs-cve-submission-20261123.zip`).
 Auto-ack received as support ticket **TUR-277**; clarification reply sent
 2026-11-23T20:44Z requesting security-team routing. Awaiting security
-designated response / CVE assignment. VulnCheck case `09cfc547-ec96-4c0f-a469-48823a8137b1` recorded 2026-11-27T18:31:14Z; repo made public manually after VulnCheck submission. The repo has no `SECURITY.md` and
+designated response / CVE assignment. VulnCheck case `09cfc547-ec96-4c0f-a469-48823a8137b1` recorded 2026-11-27T18:31:14Z; repo made public manually after VulnCheck submission. VulDB submission (`vuldb.com/?submit`) sent 2026-12-03. The repo has no `SECURITY.md` and
 GitHub private vulnerability reporting is disabled — email is the
 published channel per `turso.tech/.well-known/security.txt`.
 AFS-MCP-01 was not included in this submission.
