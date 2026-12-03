@@ -12,6 +12,7 @@
 | 2026-12-02 | Status/deadline email sent to `disclosure@vulncheck.com`: the case has no CVE reservation and no written status; reply requested by **2026-12-04T12:00:00Z** to confirm/decline/redirect. Assignment only — vendor notification and coordination were handled by the reporter. States MITRE will be asked as CNA of last resort if no reservation is confirmed | Case `09cfc547-ec96-4c0f-a469-48823a8137b1` |
 | 2026-12-02 | **VulnCheck replied 2026-12-02** (Josh Bressers, Vulnerability Analyst): substantial backlog; "We will issue IDs for your submissions when we get to them in our queue"; asked that no deadlines be set. No reservation, no ETA, no decline — the case is claimed, no reply will be sent; the MITRE CNA-LR submission proceeds at 2026-12-04T12:00Z with this reply quoted. | Case `09cfc547-ec96-4c0f-a469-48823a8137b1` |
 | 2026-12-03T17:21:36Z | AFS-NFS-01 submitted to VulDB (`vuldb.com/?submit`) — confirmation received; vendor `Turso (tursodatabase)`, product `agentfs`, CWE-22+CWE-73; entry ID pending | [`../../disclosure/received/20261203T172136Z_vuldb_submit_received.eml`](../../disclosure/received/20261203T172136Z_vuldb_submit_received.eml) |
+| 2026-12-03T19:02Z | MITRE CNA-LR CVE ID request submitted via web form — CAN `CAN-2026-2046698` (VulnCheck backlog fallback); "submission was successfully created", awaiting review | [`../../submission/mitre/form-answers.md`](../mitre/form-answers.md) |
 | 2026-12-04T12:00:00Z | Stated reply deadline for that status email — moot: VulnCheck replied on 2026-12-02 | — |
 
 ## Vendor channels used

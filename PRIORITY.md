@@ -14,8 +14,8 @@ the research even if the same issue is reported again.
 | Vendor notified | 2026-11-23T20:40:10Z — tursodatabase/agentfs (`security@turso.tech`, ticket TUR-277) |
 | This repository public | 2026-11-27T18:31:14Z |
 | CVE | none assigned |
-| CNA | VulnCheck case `09cfc547-ec96-4c0f-a469-48823a8137b1`; submission acknowledged ("logged for review"), no CVE ID reserved |
-| CNA status request | 2026-12-02 email to `disclosure@vulncheck.com`, reply deadline 2026-12-04T12:00:00Z |
+| CNA | VulnCheck case `09cfc547-ec96-4c0f-a469-48823a8137b1` (no CVE reserved, backlog); VulDB submitted 2026-12-03T17:21:36Z (entry pending); MITRE CNA-LR CAN `CAN-2026-2046698` submitted 2026-12-03T19:02Z — awaiting review |
+| CNA status request | 2026-12-02 email to `disclosure@vulncheck.com`, reply deadline 2026-12-04T12:00:00Z — VulnCheck replied 2026-12-02: backlog, no ETA |
 | Advisory source | `cve-submission/advisory.md` — sha256 `7df9191a6339f7fb05564430274dfeb1f8d7bf1055e4ffe3cf4ee17c164060cf` |
 
 ## Basis for priority
