@@ -1,0 +1,84 @@
+Delivered-To: teycir@gmail.com
+Received: by 2002:a05:7118:4613:b0:1ed:1e23:53df with SMTP id i19csp434315ggp;
+        Thu, 3 Dec 2026 09:21:37 -0800 (PST)
+X-Received: by 2002:a05:6000:470b:b0:4a8:b60c:e129 with SMTP id ffacd0b85a97d-4abb3678e16mr81135271f8f.11.1796318497371;
+        Thu, 03 Dec 2026 09:21:37 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1796318497; cv=none;
+        d=google.com; s=arc-20260327;
+        b=rtEwXPXHHwdPS5+E4Jfhqhb7OeljvnbVxAUPDPBp4+sXYli7kGdQsiR0zaobUV9fSa
+         0F0UCWRvS6a6Mf+jhN19dYrvX2NziGM3G/RCTN4Gz7wNtUFufAX1fEa4ldawoi+76Ytr
+         JCpNJ1jeiuLrU5/UtLlVIK7b0/ErWv3anRplcQeb7Ae1x5M6F3OtUYMWnwU3tF3RzpIc
+         JlDMEtUYkfS83RNG3ZLZTKK5Fxl6FyNzmjsvGdhNjczRjw2Nu3DfCPBRHjrEpWbGvi5m
+         EggSgQ3ziQPJMwydWEdE3c2LqjyfG4TMSVZdsdxiVDxZW0Yf0n588O/lORfGh8I5gcxD
+         HsFA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=date:message-id:content-location:content-base:from:subject:to
+         :dkim-signature;
+        bh=xNeTZBMn85O02lF5KUW9s96esalBTYA2i/uHpkzXGto=;
+        fh=zYFdBgFKipAmSaX1oe9Bo9pq4WznO/kGDvsMDzNvAyQ=;
+        b=sLrKVIacmmGCMMPgOYxIgLMCGuX9l9Hca4SQqXqDersnqk9YdcyXsentri4/WfRIul
+         tQJGaboPz8z/aI4hG31uDqTZlrGY/cbeGDcV1FrcL/kvcxPYyUR4ytP4Fw9LlFya9yv4
+         IJtf9WO8GT0jypBUJrALssmUqQ1avLebhNUO5JGzXckKT2C+PQ1+VGtt3ylKXJpm7Cba
+         2Ni/btVmPaw00rtL/3o7AbQpgL2tTgXZTG5Z02I/G99CHJQ+kHJnM79cSxscj9ccdegi
+         QriQJwQ9RO8v8wQt9imuTrJW+j8Etw8OQTcLM+97lzvnKbQZLlnvX+v9wMDlyixtvWCx
+         O1xg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@vuldb.com header.s=default header.b=IIDqV3fF;
+       spf=pass (google.com: domain of no-reply@vuldb.com designates 185.46.57.114 as permitted sender) smtp.mailfrom=no-reply@vuldb.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=vuldb.com
+Return-Path: <no-reply@vuldb.com>
+Received: from mc20a2201.dnh.net (mc20a2201.dnh.net. [185.46.57.114])
+        by mx.google.com with ESMTPS id ffacd0b85a97d-4d16e1a6172si348385f8f.9.2026.12.03.09.21.37
+        for <teycir@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 03 Dec 2026 09:21:37 -0800 (PST)
+Received-SPF: pass (google.com: domain of no-reply@vuldb.com designates 185.46.57.114 as permitted sender) client-ip=185.46.57.114;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@vuldb.com header.s=default header.b=IIDqV3fF;
+       spf=pass (google.com: domain of no-reply@vuldb.com designates 185.46.57.114 as permitted sender) smtp.mailfrom=no-reply@vuldb.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=vuldb.com
+Received: by mc20a2201.dnh.net (Postfix, from userid 10000)
+	id D3776437F4B8; Thu,  3 Dec 2026 18:21:36 +0100 (CET)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=vuldb.com;
+	s=default; t=1796318496;
+	bh=xNeTZBMn85O02lF5KUW9s96esalBTYA2i/uHpkzXGto=; h=To:Subject:From;
+	b=IIDqV3fFC/vx+IRxil1AdQ5vHZ5kz2WMybaHNGmdr8swIqQUXDGzoM0YSCHG+/6QG
+	 0iFBoo1RtbTEtl9BLRzRxMtALf5FZ+GzjMjm9naGJUpqYSQi/s3ihY51oP4y6jFIG6
+	 iWqn/Sj0KMpHpp24vBWWFeIOKhvSrCTCYASH85JA=
+To: teycir@gmail.com
+Subject: [VulDB] Submit received
+From: VulDB Vulnerability Moderation Team <no-reply@vuldb.com>
+X-Mailer: vuldb.com
+Content-Base: https://vuldb.com/
+Content-Location: https://vuldb.com/
+X-PPP-Message-ID: <179631849677.2200306.3939850651302029436@mc20a2201.dnh.net>
+X-PPP-Vhost: vuldb.com
+Message-Id: <20261203172136.D3776437F4B8@mc20a2201.dnh.net>
+Date: Thu,  3 Dec 2026 18:21:36 +0100 (CET)
+
+Dear teycirbensoltane,
+
+You have just submitted a new entry to be reviewed:
+
+* Title: Turso (tursodatabase)     agentfs NFSv3 filesystem server     09cfc547 Path traversal / arbitrary file read — CWE-22 (Pathname to Restr
+* Source: https://github.com/tursodatabase/agentfs
+* CVE Requested: yes
+
+Our team is going to review your submit and will process it as quickly as possible:
+
+* https://vuldb.com/kb/processing
+
+We will try to contact the vendor early to establish a coordinated disclosure, which usually takes around 5 work days until first contact:
+
+* https://vuldb.com/kb/coordinateddisclosure
+
+At the moment we receive large quantities of submits which could cause some delays in processing. Please remain patient. You will receive an email as soon as your submit is processed. In the meanwhile you are able to see the current status of your submits in your online profile:
+
+* https://vuldb.com/my/submits
+
+We appreciate your community engagement and hope to see more of it in the future.
+
+Your VulDB Moderation Team
+-- 
+Read more about our vulnerability moderation process at https://vuldb.com/kb/processing
