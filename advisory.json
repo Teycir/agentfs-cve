@@ -1,0 +1,73 @@
+{
+  "schema": "cve-repo-advisory/1",
+  "repo": "Teycir/agentfs-cve",
+  "as_of": "2026-12-07",
+  "source_of_truth": "This repository's own files. Null means not recorded here; never infer or invent values.",
+  "title": "agentfs: NFSv3 overlay LOOKUP path escape (AFS-NFS-01)",
+  "product": {
+    "name": "tursodatabase/agentfs (agentfs / agentfs-sdk 0.6.4)",
+    "upstream": "https://github.com/tursodatabase/agentfs"
+  },
+  "summary": "`serve nfs` overlay mode: an NFSv3 LOOKUP path escape leaves the overlay base directory, giving arbitrary host file disclosure and server DoS. A separate low-severity finding (AFS-MCP-01): the MCP `--tools` allowlist filters discovery but not `tools/call`.",
+  "affected": "v0.6.4 (3a5ed2b8); current main 0a014ebd (2026-06-03) still affected",
+  "fix_status": "No fix recorded; main 0a014ebd still affected (PRIORITY.md)",
+  "cwe": [],
+  "findings": [
+    {
+      "id": "AFS-NFS-01",
+      "title": "NFSv3 overlay LOOKUP path escape -> arbitrary host file disclosure + server DoS",
+      "severity": "High",
+      "cvss_version": "3.1",
+      "cvss_score": 7.7,
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "cwe": [],
+      "cve": null,
+      "status": "Vendor contacted 2026-11-23; VulnCheck case 09cfc547",
+      "note": "README alternatives: 9.1 if `--bind` exposes the port off-loopback; 6.2 without availability impact"
+    },
+    {
+      "id": "AFS-MCP-01",
+      "title": "MCP `--tools` allowlist filters discovery but not `tools/call` invocation",
+      "severity": "Low",
+      "cvss_version": "3.1",
+      "cvss_score": 3.1,
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "cwe": [],
+      "cve": null,
+      "status": "Confirmed; separate candidate, not in this submission",
+      "note": "README states 3.1, but its vector computes to 3.3 under CVSS 3.1"
+    }
+  ],
+  "cve": {
+    "ids": [],
+    "status": "None assigned (PRIORITY.md)"
+  },
+  "related_cves": [],
+  "disclosure": "VulnCheck case 09cfc547-ec96-4c0f-a469-48823a8137b1 (backlog, no CVE reserved); VulDB submitted 2026-12-03T17:21:36Z (entry pending); MITRE CNA-LR candidate CAN-2026-2046698 submitted 2026-12-03T19:02Z (awaiting review). CAN-... is a candidate ID, not a CVE ID.",
+  "status": "Vendor contacted 2026-11-23; no CVE assigned; submitted to VulnCheck, VulDB and MITRE (as of 2026-12-03).",
+  "notes": [],
+  "files": {
+    "readme": "README.md",
+    "reports": [],
+    "status_records": [
+      "PRIORITY.md"
+    ],
+    "poc": [
+      "pocs/"
+    ],
+    "evidence": [
+      "evidence/"
+    ],
+    "submission": [
+      "cve-submission/",
+      "submission/"
+    ],
+    "disclosure": [
+      "disclosure/"
+    ],
+    "assigned_cve_records": [],
+    "checksums": [
+      "evidence/SHA256SUMS.txt"
+    ]
+  }
+}
